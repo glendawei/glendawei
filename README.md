@@ -16,6 +16,7 @@ I studied Information Management at National Taiwan University and spent a semes
 | [**RL Prompt Optimization for SAM**](https://github.com/glendawei/G13_RL_Final) | Team project: a PPO agent that adds and removes point prompts for SAM-HQ to segment pores in SEM images ([report](https://github.com/glendawei/G13_RL_Final/blob/main/RL_final_project.pdf)) | PyTorch, Stable-Baselines3 |
 | [**StreaMeme**](https://github.com/glendawei/Streameme_Frontend_Only) | Capstone: real-time livestream meme recommender built on a LoRA-fine-tuned Phi-4 Multimodal; finalist, 2025 International ICT Innovative Services Awards | React, Rust |
 | [**Booklyn**](https://github.com/glendawei/Booklyn) | Book-centric social platform with reviews, AI-generated insights, and recommendations | Vue 3, Rust (Actix Web), PostgreSQL, Docker |
+| [**I'm Bank**](https://github.com/glendawei/IMbank) | Online banking system for customers and bank staff: accounts, transfers, loans, and credit cards | Flask, PostgreSQL |
 | [**Polaritique**](https://github.com/glendawei/-online-clothing-shopping-websites-) | Online clothing store with AI virtual try-on | Flask, PostgreSQL, Hugging Face |
 | [**Reddit Election Discourse**](https://github.com/glendawei/IRTM) | Sentiment analysis and clustering of Reddit comments on the 2024 U.S. election | Python, scikit-learn |
 
