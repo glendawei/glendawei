@@ -35,3 +35,11 @@ I studied Information Management at National Taiwan University and spent a semes
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 Also: MILP and robust optimization, causal inference (DiD, doubly robust estimation), LLM-as-judge evaluation, LoRA fine-tuning.
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glendawei/glendawei/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/glendawei/glendawei/output/github-snake.svg" />
+  <img alt="Snake animation eating my contribution graph" src="https://raw.githubusercontent.com/glendawei/glendawei/output/github-snake.svg" />
+</picture>
